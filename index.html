@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SMKS Islam Malahayati</title>
+  <style>
+    /* Font & Reset */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to right, #a0e9d1, #b3e5fc, #ffffff);
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(to right, #009688, #00bcd4);
+      color: white;
+      padding: 2rem;
+      text-align: center;
+      animation: fadeIn 2s ease;
+    }
+
+    header h1 {
+      font-size: 2.5rem;
+      margin-bottom: 0.5rem;
+    }
+
+    header p {
+      font-size: 1.2rem;
+      font-style: italic;
+    }
+
+    nav {
+      position: fixed;
+      top: 1rem;
+      left: 1rem;
+      z-index: 1000;
+    }
+
+    .menu-toggle {
+      width: 30px;
+      height: 25px;
+      cursor: pointer;
+    }
+
+    .menu-toggle span {
+      display: block;
+      height: 4px;
+      background: #009688;
+      margin: 5px 0;
+      transition: 0.3s;
+    }
+
+    .sidebar {
+      position: fixed;
+      top: 0;
+      left: -250px;
+      width: 250px;
+      height: 100%;
+      background: #ffffff;
+      box-shadow: 2px 0 5px rgba(0,0,0,0.2);
+      transition: left 0.3s ease;
+      padding: 2rem 1rem;
+    }
+
+    .sidebar.active {
+      left: 0;
+    }
+
+    .sidebar a {
+      display: block;
+      margin: 1rem 0;
+      color: #009688;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    section {
+      padding: 2rem;
+      animation: slideUp 1s ease;
+    }
+
+    .card {
+      background: white;
+      padding: 1.5rem;
+      margin: 1rem 0;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    .testimoni {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .testimoni .card {
+      flex: 1 1 45%;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+      margin-top: 1rem;
+    }
+
+    input, textarea {
+      padding: 0.8rem;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    button {
+      background: #009688;
+      color: white;
+      border: none;
+      padding: 0.8rem;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: background 0.3s ease;
+    }
+
+    button:hover {
+      background: #00796b;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes slideUp {
+      from { opacity: 0; transform: translateY(30px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @media (max-width: 768px) {
+      .testimoni .card {
+        flex: 1 1 100%;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="menu-toggle" onclick="toggleSidebar()">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+  </nav>
+
+  <div class="sidebar" id="sidebar">
+    <a href="#profil">Profil Sekolah</a>
+    <a href="#visi">Visi & Misi</a>
+    <a href="#program">Program Sekolah</a>
+    <a href="#kontak">Kontak</a>
+  </div>
+
+  <header>
+    <h1>SMKS ISLAM MALAHAYATI</h1>
+    <p>Yayasan Bina Bersama Indomas</p>
+  </header>
+
+  <section id="profil">
+    <div class="card">
+      <h2>Profil Sekolah</h2>
+      <p>SMKS Islam Malahayati adalah sekolah menengah kejuruan yang berkomitmen mencetak generasi islami yang kompeten di bidang teknologi dan bisnis. Terletak di Jakarta Timur, sekolah ini memiliki akreditasi A dan fasilitas lengkap untuk mendukung pembelajaran.</p>
+    </div>
+  </section>
+
+  <section id="visi">
+    <div class="card">
+      <h2>Visi & Misi</h2>
+      <p><strong>Visi:</strong> Menjadi sekolah unggulan berbasis nilai-nilai Islam yang menghasilkan lulusan berakhlak mulia dan profesional.</p>
+      <p><strong>Misi:</strong></p>
+      <ul>
+        <li>Menyelenggarakan pendidikan berkualitas berbasis teknologi dan keislaman.</li>
+        <li>Membentuk karakter siswa yang jujur, disiplin, dan bertanggung jawab.</li>
+        <li>Menyiapkan lulusan yang siap kerja dan berwirausaha.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="program">
+    <div class="card">
+      <h2>Program Keahlian</h2>
+      <ul>
+        <li><strong>Teknik Jaringan Komputer dan Telekomunikasi (TJKT)</strong></li>
+        <li><strong>Akuntansi dan Keuangan Lembaga (AKL)</strong></li>
+        <li><strong>Manajemen Perkantoran (AP)</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="card">
+      <h2>Testimoni Alumni</h2>
+      <div class="testimoni">
+        <div class="card">
+          <p>"SMKS Islam Malahayati membentuk saya menjadi pribadi yang mandiri dan siap kerja. Terima kasih guru-guru hebat!"</p>
+          <p><em>- Rina, Alumni AKL 2020</em></p>
+        </div>
+        <div class="card">
+          <p>"Saya diterima di perusahaan IT ternama berkat bekal dari jurusan TJKT. Sekolah ini luar biasa!"</p>
+          <p><em>- Dimas, Alumni TJKT 2021</em></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <div class="card">
+      <h2>Kontak Kami</h2>
+      <p>Alamat: Jl. Bima II No.3, Cijantung, Jakarta Timur</p>
+      <p>Email: smkmalahayati@indomas.sch.id</p>
+      <p>Telp: (021) 8701744</p>
+      <form>
+        <input type="text" placeholder="Nama Anda" required />
+        <input type="email" placeholder="Email Anda" required />
+        <textarea rows="4" placeholder="Pesan Anda" required></textarea>
+        <button type="submit">Kirim Pesan</button>
+      </form>
+    </div>
+  </section>
+
+  <script>
+    function toggleSidebar() {
+      document.getElementById('sidebar').classList.toggle('active');
+    }
+  </script>
+
+</body>
+</html>
